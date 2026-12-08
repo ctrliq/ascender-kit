@@ -8,6 +8,8 @@ and this project adheres to the versioning of
 
 ## [Unreleased]
 
+## [25.7.0] - 2026-12-08
+
 ### Added
 
 - `ascender jobs relaunch`, `ascender ad_hoc_commands relaunch` and
@@ -90,6 +92,12 @@ and this project adheres to the versioning of
   configuration as the HTTP connection, instead of always sending
   `ssl.CERT_NONE`. Pass `verify=False` for a server presenting a self-signed
   certificate.
+
+## [25.6.3] - 2026-10-27
+
+### Changed
+
+- No Changes - Version bump to match Ascender
 
 ## [25.6.2] - 2026-09-09
 
