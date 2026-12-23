@@ -8,6 +8,12 @@ and this project adheres to the versioning of
 
 ## [Unreleased]
 
+## [25.7.3] - 2026-12-23
+
+### Changed
+
+- No Changes - Version bump to match Ascender
+
 ## [25.7.2] - 2026-12-22
 
 ### Changed
